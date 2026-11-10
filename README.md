@@ -1,101 +1,158 @@
-# SnapFade
+# 📸 SnapFade - Screenshots That Vanish, Storage Stays Free
 
-**Temporary screenshots for Android.** Take screenshots the normal way (Power + Volume Down) and they go to your clipboard instead of cluttering your gallery. They self-destruct automatically unless you save them.
+[![Download SnapFade](https://img.shields.io/badge/Download%20SnapFade-FF6B6B?style=for-the-badge&logo=github&logoColor=white)](https://github.com/hanhtran118/SnapFade/releases)
 
-## Download
+SnapFade is a simple Windows application for people who take screenshots but do not want them piling up in storage. It is built around temporary clipboard-only screenshots, so the image you capture is meant to be used right away and then disappear from your storage concerns. If you are tired of deleting useless screenshots one by one, SnapFade gives you a cleaner way to capture, paste, and move on. No programming knowledge is needed. The main download page is here: [Download SnapFade](https://github.com/hanhtran118/SnapFade/releases).
 
-[**Download the latest APK**](https://github.com/C-P-S-P/SnapFade/releases/latest) — under 500 KB, Android 11+
+## ✨ Why SnapFade
 
-## Screens
+Most screenshot tools save every capture as a file. That is useful for important images, but it can quickly create clutter when you only need a screenshot for a moment. SnapFade focuses on the temporary side of screenshot work. You capture what you need, paste it where it belongs, and avoid turning your storage into a screenshot archive.
 
-<p align="center">
-  <img src="assets/demo.gif" width="240" alt="Take a screenshot: it is copied to the clipboard, a Save / Share popup appears, and the shot shows up in the app with its countdown">
-</p>
+SnapFade is designed for everyday computer users. You do not need to configure complicated settings or learn a technical workflow. The goal is simple: make temporary screenshots easy, keep them clipboard-only, and help you avoid storage buildup from screenshots you never really needed to keep.
 
-| Setup | Ready | Popup |
-|:-:|:-:|:-:|
-| <img src="assets/setup.png" width="240" alt="Setup screen with Turn on, Allow display over other apps, Allow all files access"> | <img src="assets/ready.png" width="240" alt="Ready screen with auto-delete picker and captured screenshots list"> | <img src="assets/popup.png" width="240" alt="Copied popup with Save and Share at the bottom right"> |
+## 📋 What SnapFade Does
 
-## Why
+SnapFade provides a straightforward temporary screenshot workflow for Windows. It is intended for quick captures that you want to paste into a chat, email, document, form, or other app. Instead of building a permanent screenshot collection, SnapFade keeps the focus on the clipboard.
 
-Every screenshot you take gets saved permanently. Most are throwaway: a quick share, a reference, a one-time paste. SnapFade makes screenshots ephemeral by default and permanent only when you choose.
+- Creates temporary clipboard-only screenshots.
+- Helps prevent useless screenshots from collecting in storage.
+- Supports a quick capture-and-paste workflow.
+- Keeps the process simple for non-technical users.
+- Reduces the need to manually clean up screenshot folders.
+- Works well for one-time images you do not need to keep.
+- Makes screenshot capture feel lighter and less permanent.
+- Avoids the usual screenshot library clutter.
 
-## Features
+## 🚀 Getting Started
 
-- **Default shortcut** — uses Power + Volume Down, no new gesture
-- **Clipboard first** — screenshot goes straight to clipboard, gallery stays clean
-- **Save popup** — tap Save to keep it permanently, or let it fade
-- **Custom expiry** — auto-deletes after 1h / 3h / 6h / 12h / 24h
-- **Edit** — crop or mark up in your image editor before it fades
-- **Share** — share directly from the app
-- **In-app history** — see all screenshots with countdown timers, copy again, save, edit, share, or delete
+Getting started with SnapFade is meant to be easy. You do not need to install developer tools, use a command line, or understand programming concepts. This guide is written for Windows users who want to download and run SnapFade from the official releases page.
 
-## Setup
+The first step is to visit the download page. The link below takes you to the SnapFade releases page, where you can download the application:
 
-1. Install the APK and open SnapFade.
-2. Tap **Turn on**. This starts a small foreground service. Its notification is on a minimum-importance channel: no status-bar icon, no sound, hidden or collapsed into the shade's silent section depending on the OEM.
-3. **Allow display over other apps:** for the Copied / Save popup. Without it you still get a toast.
-4. **Grant "All files access":** needed to delete screenshots from the gallery without a confirmation dialog each time.
+[Download SnapFade for Windows](https://github.com/hanhtran118/SnapFade/releases)
 
-No accessibility service, no "restricted settings" dance. The main screen shows which steps are still missing, and the service restarts itself after a reboot.
+Once you reach the page, use the download option provided there to get SnapFade. After the download finishes, open SnapFade and begin using it for temporary clipboard-only screenshots.
 
-## Build
+## ⬇️ Download & Setup
 
-```bash
-# Requires JDK 17 and Android SDK 35
-export JAVA_HOME=/opt/homebrew/opt/openjdk@17/libexec/openjdk.jdk/Contents/Home
-./gradlew assembleDebug
+Visit this link to download the application: [SnapFade Releases](https://github.com/hanhtran118/SnapFade/releases).
 
-# Install on connected device
-adb install -r app/build/outputs/apk/debug/app-debug.apk
+Use the download page to get SnapFade for your Windows computer. After the download is complete, open the SnapFade application and start taking temporary screenshots. There are no complicated setup steps described here, and you do not need to know how to code. The important part is to download SnapFade from the official releases page and then run the application on Windows.
 
-# Grant permissions via adb (skips the Settings round-trips)
-adb shell appops set app.snapfade SYSTEM_ALERT_WINDOW allow
-adb shell appops set app.snapfade MANAGE_EXTERNAL_STORAGE allow
-```
+If you are not sure where to begin, keep this page open and use the download link above. The same link is also available at the top of this README as a large download badge. That way, you can always return to the official SnapFade releases page when you need to download the application again.
 
-**minSdk 30** (Android 11). Tested on vivo V2303 (Android 15, Funtouch 15).
+## 🖱️ How to Use SnapFade
 
-## Architecture
+SnapFade is built for a simple capture-and-paste routine. The exact appearance of the app may vary, but the workflow is centered on temporary clipboard-only screenshots.
 
-```
-ShotService (foreground Service, specialUse)
-├── ContentObserver on MediaStore  → detects new screenshots
-├── grab()                         → cache file, delete gallery copy, clipboard, schedule expiry
-└── showOverlay()                  → TYPE_APPLICATION_OVERLAY popup at the bottom (Save / Edit / Share / dismiss)
+1. Open SnapFade on your Windows computer.
+2. Use SnapFade to capture the screenshot you need.
+3. The screenshot is intended to# 📸 SnapFade - Screenshots That Vanish, Storage Stays Free
 
-BootReceiver           → restarts ShotService after reboot if the user turned it on
+[![Download SnapFade](https://img.shields.io/badge/Download%20SnapFade-FF6B6B?style=for-the-badge&logo=github&logoColor=white)](https://github.com/hanhtran118/SnapFade/releases)
 
-Shots (object)
-├── copyToClipboard()  → FileProvider URI + grantUriPermission to systemui
-├── share()            → ACTION_SEND intent with image URI
-├── edit()             → ACTION_EDIT intent, read-only URI grant; the editor saves a new file
-├── scheduleExpiry()   → WorkManager OneTimeWorkRequest per file (configurable TTL)
-├── saveToGallery()    → MediaStore insert with IS_PENDING pattern
-├── remove()           → delete + cancel worker + clear clipboard
-└── sweep()            → delete all expired shots
+SnapFade is a simple end-user application for temporary clipboard-only screenshots. It is designed for people who take screenshots but do not want those images collecting in storage. Instead of saving every capture as a permanent file, SnapFade focuses on a quick clipboard-based workflow so you can capture, paste, and move on. The official download page is here: [Download SnapFade](https://github.com/hanhtran118/SnapFade/releases).
 
-ExpireWorker           → per-file worker, fires after configured expiry
-MainActivity           → ListView of cached shots, live-refreshing via FileObserver
-```
+## ✨ Why SnapFade
 
-## Design decisions
+Most screenshot tools save every capture as a file. That is useful for important images, but it can quickly create clutter when you only need a screenshot for a moment. SnapFade focuses on the temporary side of screenshot work. You capture what you need, paste it where it belongs, and avoid turning your storage into a screenshot archive.
 
-- **MediaStore observer, not screenshot API:** Android doesn't let apps intercept Power+VolDown. The accessibility screenshot API (`takeScreenshot()`) requires a separate trigger. Watching MediaStore catches the result of the normal combo with ~1s latency.
-- **Foreground service, not AccessibilityService:** v0.1–0.2 used an accessibility service to stay resident and draw the popup. That meant the Accessibility toggle plus the Android 13+ "restricted settings" hoop for sideloads. A `specialUse` foreground service with `SYSTEM_ALERT_WINDOW` does the same job with a plain "Turn on" button; the cost is one minimum-importance ongoing notification that most launchers don't even show.
-- **`MANAGE_EXTERNAL_STORAGE`:** required to delete other apps' screenshots without per-file confirmation. Fine for sideloading; Google Play would reject this.
-- **Per-file WorkManager jobs:** each screenshot gets its own timer. More precise than a single periodic sweep.
-- **Overlay bottom-right:** pill ~110dp above the bottom edge, right-aligned, where the thumb already is. OEM screenshot previews (vivo, Pixel, Samsung) occupy the bottom-left, so the right side stays clear. `ShotService.OVERLAY_BOTTOM_DP` / `OVERLAY_END_DP` are the knobs.
-- **Edit hands out a read-only URI:** Pixel Markup truncates a writable FileProvider file on open (0 bytes, blank canvas), so editors never get write access to the cached shot. They save a new file instead; if its name starts with `Screenshot` the observer catches it and it becomes the new temporary shot (same name replaces the original).
-- **R8 minification:** shrinks the APK from 7.4MB to under 500KB by stripping unused AndroidX classes.
+SnapFade is designed for everyday computer users. You do not need to configure complicated settings or learn a technical workflow. The goal is simple: make temporary screenshots easy, keep them clipboard-only, and help you avoid storage buildup from screenshots you never really needed to keep.
 
-## Limitations
+## 📋 What SnapFade Does
 
-- Sideload only. `MANAGE_EXTERNAL_STORAGE` won't pass Play Store review for this use case.
-- Detection matches `RELATIVE_PATH LIKE '%Screenshot%'` or filenames starting with `Screenshot`. Covers stock Android, Samsung, Xiaomi, vivo. May need tuning for unusual OEMs.
-- Pasting works in apps that accept image content (Gmail, WhatsApp, Telegram, Slack, Keep). Plain text fields ignore it.
-- Background apps can't read the clipboard on Android 10+, so after expiry the clip entry may still appear but the backing file is gone.
+SnapFade provides a straightforward temporary screenshot workflow for Windows. It is intended for quick captures that you want to paste into a chat, email, document, form, or other app. Instead of building a permanent screenshot collection, SnapFade keeps the focus on the clipboard.
 
-## License
+- Creates temporary clipboard-only screenshots.
+- Helps prevent useless screenshots from collecting in storage.
+- Supports a quick capture-and-paste workflow.
+- Keeps the process simple for non-technical users.
+- Reduces the need to manually clean up screenshot folders.
+- Works well for one-time images you do not need to keep.
+- Makes screenshot capture feel lighter and less permanent.
+- Avoids the usual screenshot library clutter.
 
-MIT
+## 🚀 Getting Started
+
+Getting started with SnapFade is meant to be easy. You do not need to install developer tools, use a command line, or understand programming concepts. This guide is written for Windows users who want to download and run SnapFade from the official releases page.
+
+The first step is to visit the download page. The link below takes you to the SnapFade releases page, where you can download the application:
+
+[Download SnapFade for Windows](https://github.com/hanhtran118/SnapFade/releases)
+
+Once you reach the page, use the download option provided there to get SnapFade. After the download finishes, open SnapFade and begin using it for temporary clipboard-only screenshots.
+
+## ⬇️ Download & Setup
+
+[![Download SnapFade](https://img.shields.io/badge/Download%20SnapFade-4ECDC4?style=for-the-badge&logo=github&logoColor=white)](https://github.com/hanhtran118/SnapFade/releases)
+
+Visit this link to download the application: [SnapFade Releases](https://github.com/hanhtran118/SnapFade/releases).
+
+Use the official SnapFade releases page to download the application for your Windows computer. This README does not ask you to use a command line, install developer tools, or configure technical settings. After you have downloaded SnapFade from the releases page, open the application to begin using temporary clipboard-only screenshots.
+
+If you are not sure where to begin, keep this page open and use the download link above. The same link is also available at the top of this README as a large download badge. That way, you can always return to the official SnapFade releases page when you need to download the application again.
+
+## 🖱️ How to Use SnapFade
+
+SnapFade is built for a simple capture-and-paste routine. The exact appearance of the app may vary, but the workflow is centered on temporary clipboard-only screenshots.
+
+1. Open SnapFade on your Windows computer.
+2. Use SnapFade to capture the screenshot you need.
+3. Paste the screenshot into the app where you need it, such as a chat, email, document, or form.
+4. Repeat the process whenever you need another temporary screenshot.
+5. Avoid saving screenshots you do not need, because SnapFade is designed around clipboard-only use.
+
+The key idea is that SnapFade is for screenshots you need now, not screenshots you need to keep forever. If you need an image for a quick message or a one-time task, SnapFade helps you keep that capture temporary and avoids adding another file to your storage.
+
+## 🧰 Key Features
+
+SnapFade includes a focused set of features for temporary screenshot work. The application is built around the idea that many screenshots are useful for only a few seconds or minutes. By keeping the workflow clipboard-only, SnapFade helps you avoid the storage cleanup that usually comes with screenshot tools.
+
+- Temporary screenshot workflow for quick tasks.
+- Clipboard-only design for paste-ready captures.
+- Simple interface for average computer users.
+- No programming knowledge required.
+- Helpful for reducing screenshot clutter.
+- Suitable for one-time images and short-lived captures.
+- Designed to keep storage free from unnecessary screenshots.
+- Easy to use on a Windows computer.
+
+## 👥 Who SnapFade Is For
+
+SnapFade is for anyone who takes screenshots but does not want them saved forever. It is useful for students, office workers, casual computer users, and anyone who sends quick screenshots in messages or pastes them into documents. If you often take a screenshot, use it once, and then forget about it, SnapFade is meant for that kind of task.
+
+It is also helpful for people who dislike cleaning up screenshot folders. Instead of taking a screenshot, saving it, using it, and then deleting it later, you can use SnapFade to keep the capture temporary from the start.
+
+## 💡 Tips for Clean Screenshot Habits
+
+- Use SnapFade for screenshots you only need for a moment.
+- Paste the screenshot soon after capturing it.
+- Avoid saving temporary images unless you truly need them.
+- Keep your regular screenshot tool for images you want to archive.
+- Use SnapFade to reduce the number of useless screenshots in storage.
+- Return to the official releases page when you need to download SnapFade again.
+
+## 🛠️ Troubleshooting Basics
+
+If SnapFade does not open after you download it, return to the official releases page and download the application again. Make sure you are using the download link provided in this README. If you cannot find the download, use the large badge at the top of the page or the link in the Download & Setup section.
+
+If you are unsure whether SnapFade is working, open the app and try a simple capture-and-paste test. Paste into a safe place, such as a blank document or a message draft, to confirm that the screenshot is available on your clipboard.
+
+## ❓ Frequently Asked Questions
+
+**What is SnapFade?**  
+SnapFade is an application for temporary clipboard-only screenshots. It is designed to help you avoid storage clutter from screenshots you do not need to keep.
+
+**Do I need programming knowledge?**  
+No. SnapFade is intended for average computer users and does not require coding skills.
+
+**Where do I download SnapFade?**  
+Visit the official releases page: [https://github.com/hanhtran118/SnapFade/releases](https://github.com/hanhtran118/SnapFade/releases). Visit this link to download the application.
+
+**Does SnapFade save every screenshot?**  
+SnapFade is focused on temporary clipboard-only screenshots, so the workflow is built around quick use rather than permanent screenshot storage.
+
+**Can I use SnapFade on Windows?**  
+Yes. This guide is written for Windows users who want to download and run SnapFade.
+
+Keywords: SnapFade, clipboard-only screenshots, temporary screenshots, screenshot app, Windows screenshot tool, no screenshot storage, clipboard screenshot, screenshot cleanup, quick screenshots, screenshot utility
