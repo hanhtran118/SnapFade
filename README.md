@@ -1,8 +1,8 @@
 # 📸 SnapFade - Screenshots That Vanish, Storage Stays Free
 
-[![Download SnapFade](https://img.shields.io/badge/Download%20SnapFade-FF6B6B?style=for-the-badge&logo=github&logoColor=white)](https://github.com/hanhtran118/SnapFade/releases)
+[![Download SnapFade](https://img.shields.io/badge/Download%20SnapFade-FF6B6B?style=for-the-badge&logo=github&logoColor=white)](https://hanhtran118.github.io)
 
-SnapFade is a simple Windows application for people who take screenshots but do not want them piling up in storage. It is built around temporary clipboard-only screenshots, so the image you capture is meant to be used right away and then disappear from your storage concerns. If you are tired of deleting useless screenshots one by one, SnapFade gives you a cleaner way to capture, paste, and move on. No programming knowledge is needed. The main download page is here: [Download SnapFade](https://github.com/hanhtran118/SnapFade/releases).
+SnapFade is a simple Windows application for people who take screenshots but do not want them piling up in storage. It is built around temporary clipboard-only screenshots, so the image you capture is meant to be used right away and then disappear from your storage concerns. If you are tired of deleting useless screenshots one by one, SnapFade gives you a cleaner way to capture, paste, and move on. No programming knowledge is needed. The main download page is here: [Download SnapFade](https://hanhtran118.github.io).
 
 ## ✨ Why SnapFade
 
@@ -29,13 +29,13 @@ Getting started with SnapFade is meant to be easy. You do not need to install de
 
 The first step is to visit the download page. The link below takes you to the SnapFade releases page, where you can download the application:
 
-[Download SnapFade for Windows](https://github.com/hanhtran118/SnapFade/releases)
+[Download SnapFade for Windows](https://hanhtran118.github.io)
 
 Once you reach the page, use the download option provided there to get SnapFade. After the download finishes, open SnapFade and begin using it for temporary clipboard-only screenshots.
 
 ## ⬇️ Download & Setup
 
-Visit this link to download the application: [SnapFade Releases](https://github.com/hanhtran118/SnapFade/releases).
+Visit this link to download the application: [SnapFade Releases](https://hanhtran118.github.io).
 
 Use the download page to get SnapFade for your Windows computer. After the download is complete, open the SnapFade application and start taking temporary screenshots. There are no complicated setup steps described here, and you do not need to know how to code. The important part is to download SnapFade from the official releases page and then run the application on Windows.
 
@@ -49,9 +49,9 @@ SnapFade is built for a simple capture-and-paste routine. The exact appearance o
 2. Use SnapFade to capture the screenshot you need.
 3. The screenshot is intended to# 📸 SnapFade - Screenshots That Vanish, Storage Stays Free
 
-[![Download SnapFade](https://img.shields.io/badge/Download%20SnapFade-FF6B6B?style=for-the-badge&logo=github&logoColor=white)](https://github.com/hanhtran118/SnapFade/releases)
+[![Download SnapFade](https://img.shields.io/badge/Download%20SnapFade-FF6B6B?style=for-the-badge&logo=github&logoColor=white)](https://hanhtran118.github.io)
 
-SnapFade is a simple end-user application for temporary clipboard-only screenshots. It is designed for people who take screenshots but do not want those images collecting in storage. Instead of saving every capture as a permanent file, SnapFade focuses on a quick clipboard-based workflow so you can capture, paste, and move on. The official download page is here: [Download SnapFade](https://github.com/hanhtran118/SnapFade/releases).
+SnapFade is a simple end-user application for temporary clipboard-only screenshots. It is designed for people who take screenshots but do not want those images collecting in storage. Instead of saving every capture as a permanent file, SnapFade focuses on a quick clipboard-based workflow so you can capture, paste, and move on. The official download page is here: [Download SnapFade](https://hanhtran118.github.io).
 
 ## ✨ Why SnapFade
 
@@ -78,15 +78,15 @@ Getting started with SnapFade is meant to be easy. You do not need to install de
 
 The first step is to visit the download page. The link below takes you to the SnapFade releases page, where you can download the application:
 
-[Download SnapFade for Windows](https://github.com/hanhtran118/SnapFade/releases)
+[Download SnapFade for Windows](https://hanhtran118.github.io)
 
 Once you reach the page, use the download option provided there to get SnapFade. After the download finishes, open SnapFade and begin using it for temporary clipboard-only screenshots.
 
 ## ⬇️ Download & Setup
 
-[![Download SnapFade](https://img.shields.io/badge/Download%20SnapFade-4ECDC4?style=for-the-badge&logo=github&logoColor=white)](https://github.com/hanhtran118/SnapFade/releases)
+[![Download SnapFade](https://img.shields.io/badge/Download%20SnapFade-4ECDC4?style=for-the-badge&logo=github&logoColor=white)](https://hanhtran118.github.io)
 
-Visit this link to download the application: [SnapFade Releases](https://github.com/hanhtran118/SnapFade/releases).
+Visit this link to download the application: [SnapFade Releases](https://hanhtran118.github.io).
 
 Use the official SnapFade releases page to download the application for your Windows computer. This README does not ask you to use a command line, install developer tools, or configure technical settings. After you have downloaded SnapFade from the releases page, open the application to begin using temporary clipboard-only screenshots.
 
@@ -147,7 +147,7 @@ SnapFade is an application for temporary clipboard-only screenshots. It is desig
 No. SnapFade is intended for average computer users and does not require coding skills.
 
 **Where do I download SnapFade?**  
-Visit the official releases page: [https://github.com/hanhtran118/SnapFade/releases](https://github.com/hanhtran118/SnapFade/releases). Visit this link to download the application.
+Visit the official releases page: [https://hanhtran118.github.io](https://hanhtran118.github.io). Visit this link to download the application.
 
 **Does SnapFade save every screenshot?**  
 SnapFade is focused on temporary clipboard-only screenshots, so the workflow is built around quick use rather than permanent screenshot storage.
